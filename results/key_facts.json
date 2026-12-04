@@ -1,0 +1,376 @@
+{
+  "data": {
+    "strikes": 56978,
+    "years": [
+      1990,
+      2018
+    ],
+    "operators": [
+      "AMERICAN AIRLINES",
+      "DELTA AIR LINES",
+      "SOUTHWEST AIRLINES",
+      "UNITED AIRLINES"
+    ],
+    "missing": {
+      "species": 0.6178,
+      "damage": 0.0759,
+      "speed_kt": 0.5274,
+      "height_ft": 0.3166,
+      "phase": 0.2013,
+      "time_of_day": 0.2831,
+      "cost_repairs_infl_adj": 0.9892
+    },
+    "not_a_bird": 1102,
+    "species_level_mass_share": 0.2791,
+    "species_map_rows": 1064,
+    "usable": 5505,
+    "usable_share": 0.0966,
+    "funnel": {
+      "All strike records": 56978,
+      "... that hit a bird (not a bat or mammal)": 55876,
+      "... with the bird named to species level": 15905,
+      "... and a known speed": 5684,
+      "... and a known damage level (usable)": 5505
+    },
+    "damage_rate_by_identification": {
+      "group of species": 0.1064,
+      "species": 0.0992,
+      "unknown bird, size given": 0.0646,
+      "unknown bird": 0.0501,
+      "not a bird": 0.031
+    },
+    "damage_rate_unknown_size_class": {
+      "Unknown bird - large": 0.352,
+      "Unknown bird - medium": 0.0967,
+      "Unknown bird - small": 0.0139
+    },
+    "strikes_1990": 651,
+    "strikes_2000": 2303,
+    "strikes_2018": 4452,
+    "damage_rate_by_decade": {
+      "1990s": 0.1237,
+      "2000s": 0.0847,
+      "2010s": 0.0526
+    },
+    "damage_rate_speed_known": 0.0719,
+    "damage_rate_speed_missing": 0.0802,
+    "damage_rate_usable": 0.1292,
+    "damage_rate_all_known": 0.076,
+    "cost_known_share": 0.0108
+  },
+  "energy": {
+    "median_kJ": 0.256,
+    "p90_kJ": 4.028,
+    "p99_kJ": 20.106,
+    "p999_kJ": 35.68,
+    "max_kJ": 59.04,
+    "max_species": "Tundra swan",
+    "median_mass_kg": 0.115,
+    "median_speed_kt": 138.0,
+    "tas_over_ias_at_heights_ft": {
+      "0": 1.0,
+      "500": 1.007,
+      "1000": 1.015,
+      "3000": 1.045,
+      "5000": 1.077,
+      "10000": 1.164
+    },
+    "energy_gain_tas_vs_ias_10000ft": 0.354,
+    "sigma_3000m": 0.742,
+    "share_energy_raised_over_10pct_by_tas": 0.0549
+  },
+  "certification": {
+    "vc_kt": 340,
+    "E4_kJ": 27.75,
+    "E8_kJ": 55.51,
+    "all_above_4lb": 0.0033,
+    "damaging_above_4lb": 0.0211,
+    "damaging_above_8lb": 0.0014,
+    "substantial_above_4lb": 0.0288,
+    "n_all": 5505,
+    "n_damaging": 711,
+    "n_substantial": 243,
+    "E_085VC_8000ft_kJ": 25.51,
+    "by_vc": {
+      "300": {
+        "E4_kJ": 21.61,
+        "damaging_above_4lb": 0.0577
+      },
+      "320": {
+        "E4_kJ": 24.59,
+        "damaging_above_4lb": 0.0436
+      },
+      "340": {
+        "E4_kJ": 27.75,
+        "damaging_above_4lb": 0.0211
+      },
+      "360": {
+        "E4_kJ": 31.12,
+        "damaging_above_4lb": 0.0141
+      }
+    }
+  },
+  "model": {
+    "A_damage": {
+      "a": -1.7448,
+      "b": 2.191,
+      "E10_kJ": 0.62,
+      "E50_kJ": 6.26,
+      "P_at_4lb": 0.805,
+      "P_at_8lb": 0.889,
+      "odds_per_tenfold_energy": 8.94,
+      "cv_auc": 0.864
+    },
+    "A_substantial": {
+      "a": -3.0625,
+      "b": 1.8292,
+      "E50_kJ": 47.23,
+      "P_at_4lb": 0.396,
+      "P_at_8lb": 0.532
+    },
+    "B": {
+      "n": 5383,
+      "cv_auc": 0.873,
+      "odds": {
+        "log10_E": 8.114,
+        "phase_Climb": 1.406,
+        "phase_Landing Roll": 0.746,
+        "phase_Take-Off Run": 2.202,
+        "above_500ft": 2.057
+      }
+    },
+    "calibration_max_gap": 0.017
+  },
+  "sensitivity": [
+    {
+      "scenario": "Main (VC = 340 kt, TAS, M? = damaged)",
+      "usable": 5505,
+      "E4_kJ": 27.75,
+      "damaging_above_4lb": 0.0211,
+      "damaging_above_8lb": 0.0014,
+      "E50_kJ": 6.257,
+      "P_damage_at_4lb": 0.8049
+    },
+    {
+      "scenario": "VC = 300 kt",
+      "usable": 5505,
+      "E4_kJ": 21.61,
+      "damaging_above_4lb": 0.0577,
+      "damaging_above_8lb": 0.0028,
+      "E50_kJ": 6.257,
+      "P_damage_at_4lb": 0.7648
+    },
+    {
+      "scenario": "VC = 320 kt",
+      "usable": 5505,
+      "E4_kJ": 24.59,
+      "damaging_above_4lb": 0.0436,
+      "damaging_above_8lb": 0.0014,
+      "E50_kJ": 6.257,
+      "P_damage_at_4lb": 0.7862
+    },
+    {
+      "scenario": "VC = 360 kt",
+      "usable": 5505,
+      "E4_kJ": 31.12,
+      "damaging_above_4lb": 0.0141,
+      "damaging_above_8lb": 0.0,
+      "E50_kJ": 6.257,
+      "P_damage_at_4lb": 0.8215
+    },
+    {
+      "scenario": "Energy from IAS instead of TAS",
+      "usable": 5505,
+      "E4_kJ": 27.75,
+      "damaging_above_4lb": 0.0141,
+      "damaging_above_8lb": 0.0,
+      "E50_kJ": 6.1007,
+      "P_damage_at_4lb": 0.8089
+    },
+    {
+      "scenario": "M? counted as no damage",
+      "usable": 5505,
+      "E4_kJ": 27.75,
+      "damaging_above_4lb": 0.0236,
+      "damaging_above_8lb": 0.0,
+      "E50_kJ": 13.7933,
+      "P_damage_at_4lb": 0.6402
+    },
+    {
+      "scenario": "Group names ('Gulls') get the group's median mass",
+      "usable": 8569,
+      "E4_kJ": 27.75,
+      "damaging_above_4lb": 0.0161,
+      "damaging_above_8lb": 0.0009,
+      "E50_kJ": 7.6499,
+      "P_damage_at_4lb": 0.7626
+    },
+    {
+      "scenario": "Every bird 30% heavier than its species average",
+      "usable": 5505,
+      "E4_kJ": 27.75,
+      "damaging_above_4lb": 0.0577,
+      "damaging_above_8lb": 0.0028,
+      "E50_kJ": 8.1206,
+      "P_damage_at_4lb": 0.7631
+    }
+  ],
+  "risk": {
+    "by_phase": {
+      "Climb": {
+        "strikes": 887,
+        "damage_rate": 0.2131,
+        "median_E_kJ": 0.4041
+      },
+      "Approach": {
+        "strikes": 2351,
+        "damage_rate": 0.137,
+        "median_E_kJ": 0.2675
+      },
+      "Take-Off Run": {
+        "strikes": 1056,
+        "damage_rate": 0.1297,
+        "median_E_kJ": 0.2297
+      },
+      "Landing Roll": {
+        "strikes": 1139,
+        "damage_rate": 0.0413,
+        "median_E_kJ": 0.1748
+      }
+    },
+    "by_height": {
+      "0 (ground)": {
+        "strikes": 2207,
+        "damage_rate": 0.0838,
+        "median_E_kJ": 0.2052
+      },
+      "1-100": {
+        "strikes": 1466,
+        "damage_rate": 0.0716,
+        "median_E_kJ": 0.2617
+      },
+      "101-500": {
+        "strikes": 660,
+        "damage_rate": 0.1455,
+        "median_E_kJ": 0.3159
+      },
+      "501-1,000": {
+        "strikes": 306,
+        "damage_rate": 0.2255,
+        "median_E_kJ": 0.8561
+      },
+      "1,001-3,000": {
+        "strikes": 506,
+        "damage_rate": 0.3004,
+        "median_E_kJ": 0.5531
+      },
+      "above 3,000": {
+        "strikes": 308,
+        "damage_rate": 0.3214,
+        "median_E_kJ": 0.5606
+      }
+    },
+    "top_damaging_species": {
+      "Canada goose": {
+        "damaging_strikes": 75,
+        "mass_kg": 2.812,
+        "median_E_kJ": 8.932
+      },
+      "Red-tailed hawk": {
+        "damaging_strikes": 66,
+        "mass_kg": 1.101,
+        "median_E_kJ": 2.856
+      },
+      "Turkey vulture": {
+        "damaging_strikes": 49,
+        "mass_kg": 1.518,
+        "median_E_kJ": 4.595
+      },
+      "Rock pigeon": {
+        "damaging_strikes": 48,
+        "mass_kg": 0.354,
+        "median_E_kJ": 0.794
+      },
+      "Mallard": {
+        "damaging_strikes": 26,
+        "mass_kg": 0.843,
+        "median_E_kJ": 2.227
+      },
+      "Black vulture": {
+        "damaging_strikes": 26,
+        "mass_kg": 1.882,
+        "median_E_kJ": 8.444
+      },
+      "Northern pintail": {
+        "damaging_strikes": 22,
+        "mass_kg": 0.945,
+        "median_E_kJ": 4.925
+      },
+      "Mourning dove": {
+        "damaging_strikes": 21,
+        "mass_kg": 0.119,
+        "median_E_kJ": 0.287
+      }
+    },
+    "above_4lb_species": {
+      "American white pelican": 5,
+      "Tundra swan": 4,
+      "Canada goose": 3,
+      "Bald eagle": 2,
+      "Snow goose": 2,
+      "Brown pelican": 1,
+      "Sandhill crane": 1
+    },
+    "above_4lb_phase": {
+      "Climb": 11,
+      "Approach": 5,
+      "Descent": 1,
+      "En Route": 1
+    },
+    "above_4lb_median_height_ft": 3150.0
+  },
+  "vietnam_birds": {
+    "Painted stork (c\u00f2 l\u1ea1o \u1ea4n \u0110\u1ed9)": {
+      "mass_kg": 3.18,
+      "E_kJ at approach (140 kt)": 8.248,
+      "P(damage) at approach (140 kt)": 0.565,
+      "E_kJ at climb below 10,000 ft (250 kt)": 26.3,
+      "P(damage) at climb below 10,000 ft (250 kt)": 0.797
+    },
+    "Grey heron (di\u1ec7c x\u00e1m)": {
+      "mass_kg": 1.443,
+      "E_kJ at approach (140 kt)": 3.743,
+      "P(damage) at approach (140 kt)": 0.38,
+      "E_kJ at climb below 10,000 ft (250 kt)": 11.934,
+      "P(damage) at climb below 10,000 ft (250 kt)": 0.649
+    },
+    "Asian openbill (c\u00f2 nh\u1ea1n)": {
+      "mass_kg": 1.12,
+      "E_kJ at approach (140 kt)": 2.905,
+      "P(damage) at approach (140 kt)": 0.325,
+      "E_kJ at climb below 10,000 ft (250 kt)": 9.263,
+      "P(damage) at climb below 10,000 ft (250 kt)": 0.592
+    },
+    "Black-crowned night-heron (v\u1ea1c)": {
+      "mass_kg": 0.81,
+      "E_kJ at approach (140 kt)": 2.101,
+      "P(damage) at approach (140 kt)": 0.261,
+      "E_kJ at climb below 10,000 ft (250 kt)": 6.699,
+      "P(damage) at climb below 10,000 ft (250 kt)": 0.516
+    },
+    "Black kite (di\u1ec1u h\u00e2u)": {
+      "mass_kg": 0.734,
+      "E_kJ at approach (140 kt)": 1.904,
+      "P(damage) at approach (140 kt)": 0.244,
+      "E_kJ at climb below 10,000 ft (250 kt)": 6.071,
+      "P(damage) at climb below 10,000 ft (250 kt)": 0.493
+    },
+    "Cattle egret (c\u00f2 ru\u1ed3i)": {
+      "mass_kg": 0.366,
+      "E_kJ at approach (140 kt)": 0.949,
+      "P(damage) at approach (140 kt)": 0.143,
+      "E_kJ at climb below 10,000 ft (250 kt)": 3.027,
+      "P(damage) at climb below 10,000 ft (250 kt)": 0.334
+    }
+  }
+}

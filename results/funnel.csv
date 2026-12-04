@@ -1,0 +1,6 @@
+step,strikes,share_of_all
+All strike records,56978,1.0
+... that hit a bird (not a bat or mammal),55876,0.9806592017971849
+... with the bird named to species level,15905,0.2791428270560567
+... and a known speed,5684,0.09975780125662537
+... and a known damage level (usable),5505,0.09661623784618625

@@ -1,0 +1,11 @@
+# Everything needed to rebuild the project from raw data, run the tests and the notebooks
+-r requirements.txt
+pyreadr>=0.5          # reads the EltonTraits .rda file once, in scripts/download_data.py
+matplotlib>=3.8
+jupyter
+nbformat
+nbconvert
+ipykernel
+pytest>=8
+ruff
+markdown>=3.5        # scripts/build_paper_pdf.py

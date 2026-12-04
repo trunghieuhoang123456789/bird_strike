@@ -1,0 +1,172 @@
+{
+  "vc_kt": 340,
+  "vc_grid": [
+    300,
+    320,
+    340,
+    360
+  ],
+  "curve": {
+    "damaged": {
+      "a": -1.7448430885772608,
+      "b": 2.1910115391161407
+    },
+    "substantial": {
+      "a": -3.0624529678102124,
+      "b": 1.8291748026873427
+    }
+  },
+  "kt_to_ms": 0.514444,
+  "lb_to_kg": 0.453592,
+  "ft_to_m": 0.3048,
+  "strikes": 56978,
+  "usable": 5505,
+  "years": [
+    1990,
+    2018
+  ],
+  "facts": {
+    "data": {
+      "strikes": 56978,
+      "years": [
+        1990,
+        2018
+      ],
+      "operators": [
+        "AMERICAN AIRLINES",
+        "DELTA AIR LINES",
+        "SOUTHWEST AIRLINES",
+        "UNITED AIRLINES"
+      ],
+      "missing": {
+        "species": 0.6178,
+        "damage": 0.0759,
+        "speed_kt": 0.5274,
+        "height_ft": 0.3166,
+        "phase": 0.2013,
+        "time_of_day": 0.2831,
+        "cost_repairs_infl_adj": 0.9892
+      },
+      "not_a_bird": 1102,
+      "species_level_mass_share": 0.2791,
+      "species_map_rows": 1064,
+      "usable": 5505,
+      "usable_share": 0.0966,
+      "funnel": {
+        "All strike records": 56978,
+        "... that hit a bird (not a bat or mammal)": 55876,
+        "... with the bird named to species level": 15905,
+        "... and a known speed": 5684,
+        "... and a known damage level (usable)": 5505
+      },
+      "damage_rate_by_identification": {
+        "group of species": 0.1064,
+        "species": 0.0992,
+        "unknown bird, size given": 0.0646,
+        "unknown bird": 0.0501,
+        "not a bird": 0.031
+      },
+      "damage_rate_unknown_size_class": {
+        "Unknown bird - large": 0.352,
+        "Unknown bird - medium": 0.0967,
+        "Unknown bird - small": 0.0139
+      },
+      "strikes_1990": 651,
+      "strikes_2000": 2303,
+      "strikes_2018": 4452,
+      "damage_rate_by_decade": {
+        "1990s": 0.1237,
+        "2000s": 0.0847,
+        "2010s": 0.0526
+      },
+      "damage_rate_speed_known": 0.0719,
+      "damage_rate_speed_missing": 0.0802,
+      "damage_rate_usable": 0.1292,
+      "damage_rate_all_known": 0.076,
+      "cost_known_share": 0.0108
+    },
+    "energy": {
+      "median_kJ": 0.256,
+      "p90_kJ": 4.028,
+      "p99_kJ": 20.106,
+      "p999_kJ": 35.68,
+      "max_kJ": 59.04,
+      "max_species": "Tundra swan",
+      "median_mass_kg": 0.115,
+      "median_speed_kt": 138.0,
+      "tas_over_ias_at_heights_ft": {
+        "0": 1.0,
+        "500": 1.007,
+        "1000": 1.015,
+        "3000": 1.045,
+        "5000": 1.077,
+        "10000": 1.164
+      },
+      "energy_gain_tas_vs_ias_10000ft": 0.354,
+      "sigma_3000m": 0.742,
+      "share_energy_raised_over_10pct_by_tas": 0.0549
+    },
+    "certification": {
+      "vc_kt": 340,
+      "E4_kJ": 27.75,
+      "E8_kJ": 55.51,
+      "all_above_4lb": 0.0033,
+      "damaging_above_4lb": 0.0211,
+      "damaging_above_8lb": 0.0014,
+      "substantial_above_4lb": 0.0288,
+      "n_all": 5505,
+      "n_damaging": 711,
+      "n_substantial": 243,
+      "E_085VC_8000ft_kJ": 25.51,
+      "by_vc": {
+        "300": {
+          "E4_kJ": 21.61,
+          "damaging_above_4lb": 0.0577
+        },
+        "320": {
+          "E4_kJ": 24.59,
+          "damaging_above_4lb": 0.0436
+        },
+        "340": {
+          "E4_kJ": 27.75,
+          "damaging_above_4lb": 0.0211
+        },
+        "360": {
+          "E4_kJ": 31.12,
+          "damaging_above_4lb": 0.0141
+        }
+      }
+    },
+    "model": {
+      "A_damage": {
+        "a": -1.7448,
+        "b": 2.191,
+        "E10_kJ": 0.62,
+        "E50_kJ": 6.26,
+        "P_at_4lb": 0.805,
+        "P_at_8lb": 0.889,
+        "odds_per_tenfold_energy": 8.94,
+        "cv_auc": 0.864
+      },
+      "A_substantial": {
+        "a": -3.0625,
+        "b": 1.8292,
+        "E50_kJ": 47.23,
+        "P_at_4lb": 0.396,
+        "P_at_8lb": 0.532
+      },
+      "B": {
+        "n": 5383,
+        "cv_auc": 0.873,
+        "odds": {
+          "log10_E": 8.114,
+          "phase_Climb": 1.406,
+          "phase_Landing Roll": 0.746,
+          "phase_Take-Off Run": 2.202,
+          "above_500ft": 2.057
+        }
+      },
+      "calibration_max_gap": 0.017
+    }
+  }
+}
