@@ -121,6 +121,11 @@ ground level. Results describe four US carriers, 1990–2018. This is independen
 }
 ```
 
+## Acknowledgements
+
+This project was developed under the mentorship of **Ngô Minh Đức**, who provided the initial codebase and analysis.
+The student's report, written independently by **Hoàng Hiếu Trung**, will be added to this repository.
+
 ## Data sources
 
 * FAA National Wildlife Strike Database — [TidyTuesday extract, 2019-07-23](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-07-23).
