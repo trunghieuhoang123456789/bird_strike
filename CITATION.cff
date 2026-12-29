@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this analysis or code, please cite it as below."
 title: "How Well Does the 4-lb Bird Certification Standard Cover Real Bird Strikes? An Energy-Based Analysis of 57,000 US Airline Strike Records"
 authors:
-  - family-names: Ngo
-    given-names: Duc Minh
+  - family-names: Hoàng
+    given-names: Hiếu Trung
 date-released: 2026-12-04
 license: MIT
-repository-code: "https://github.com/ducminhngo871/bird-strike-energy"
+repository-code: "https://github.com/trunghieuhoang123456789/bird_strike"
 keywords: [bird strike, aircraft certification, 14 CFR Part 25, kinetic energy, aviation safety]

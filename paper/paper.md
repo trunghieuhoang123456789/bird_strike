@@ -1,6 +1,6 @@
 # How Well Does the 4-lb Bird Certification Standard Cover Real Bird Strikes? An Energy-Based Analysis of 57,000 US Airline Strike Records
 
-**Duc Minh Ngo** · Independent research · December 2026
+**Hoàng Hiếu Trung** · Independent research · December 2026
 
 ---
 

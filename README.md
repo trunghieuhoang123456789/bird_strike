@@ -112,12 +112,12 @@ ground level. Results describe four US carriers, 1990–2018. This is independen
 ## Citation
 
 ```bibtex
-@misc{ngo2026birdstrike,
-  author = {Ngo, Duc Minh},
+@misc{hoang2026birdstrike,
+  author = {Hoàng, Hiếu Trung},
   title  = {How Well Does the 4-lb Bird Certification Standard Cover Real Bird Strikes?
             An Energy-Based Analysis of 57,000 US Airline Strike Records},
   year   = {2026},
-  url    = {https://github.com/ducminhngo871/bird-strike-energy}
+  url    = {https://github.com/trunghieuhoang123456789/bird_strike}
 }
 ```
 
